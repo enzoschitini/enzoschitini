@@ -28,7 +28,7 @@
 
 <!-- GIF -->
 <p align="left">
-  <img align="center" src="https://github.com/VariableBee/VariableBee/assets/77739311/4e9f41af-6b57-49a7-b15a-74322e96b4d7" alt="Imagem">
+<img align="center" src="https://github.com/VariableBee/VariableBee/assets/77739311/4e9f41af-6b57-49a7-b15a-74322e96b4d7" alt="Imagem">
 </p>
 
 ---
@@ -51,6 +51,13 @@ Estúdio de geração de imagens com IA em Streamlit, com dois modos — texto-p
 
 **[Gerador de Conteúdos](https://github.com/enzoschitini/better-ai/blob/production/doc/Streamlit%20Applications/Content%20Generator.ipynb)**
 Aplicação Streamlit com arquitetura RAG conectada ao Pinecone, alimentada com catálogos e documentos do Grupo O Boticário. Gera textos no tom real da marca, com controle total sobre objetivo, restrições, modelo de linguagem, idioma e profundidade de busca.
+
+---
+
+## 🎓 Cursos
+
+**[Ready to Deploy](https://github.com/enzoschitini/ready-to-deploy)** · [Acesse o curso](https://enzoschitini.github.io/ready-to-deploy/index.html)
+Python do zero ao primeiro deploy. Curso completo para iniciantes que querem colocar código em produção.
 
 ---
 
@@ -90,6 +97,6 @@ Dashboard interativo sobre vendas, logística, produtos e avaliações de um e-c
 ---
 
 <p align="center">
-  <b>Enzo Schitini</b> · Data Scientist & AI Engineer<br>
-  <a href="https://www.linkedin.com/in/enzoschitini/">Vamos conversar no LinkedIn →</a>
+<b>Enzo Schitini</b> · Data Scientist & AI Engineer<br>
+<a href="https://www.linkedin.com/in/enzoschitini/">Vamos conversar no LinkedIn →</a>
 </p>
