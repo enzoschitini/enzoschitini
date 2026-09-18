@@ -54,10 +54,10 @@ Aplicação Streamlit com arquitetura RAG conectada ao Pinecone, alimentada com 
 
 ---
 
-## 🎓 Cursos
+## 🎓 ~/.ready-to-deploy.py
 
 **[Ready to Deploy](https://github.com/enzoschitini/ready-to-deploy)** · [Acesse o curso](https://enzoschitini.github.io/ready-to-deploy/index.html)
-Python do zero ao primeiro deploy. Curso completo para iniciantes que querem colocar código em produção.
+Criei o Ready To Deploy pra presentear a comunidade brasileira e italiana de devs com: um roadmap completo para iniciantes que querem colocar código em produção, conteúdo de qualidade, em português e italiano, sem paywall.
 
 ---
 
