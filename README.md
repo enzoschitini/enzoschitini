@@ -47,6 +47,23 @@ Transformo dados e modelos de linguagem em produtos que geram impacto real de ne
 
 ## 🤖 IA Generativa & Agentes
 
+<table>
+<tr>
+<td width="150" align="center">
+<a href="https://github.com/enzoschitini/alighiero"><img src="https://raw.githubusercontent.com/enzoschitini/alighiero/production/image/logo_blink.svg" alt="Logo do Alighiero" width="110"></a>
+</td>
+<td>
+<b><a href="https://github.com/enzoschitini/alighiero">Alighiero · AI Ecosystem</a></b> &nbsp;⭐ <sub><b>PROJETO PRINCIPAL</b></sub><br>
+Meu ecossistema de agentes de IA que planejam, delegam e usam ferramentas.
+<ul>
+<li><b>Multiagentes:</b> pesquisas divididas entre subagentes especializados</li>
+<li><b>Harness próprio:</b> construído para o agente tomar boas decisões</li>
+<li><b>Observabilidade:</b> tokens, custo e erros de cada execução em um painel local</li>
+</ul>
+</td>
+</tr>
+</table>
+
 **[Lummina](https://github.com/enzoschitini/lummina)**
 Aplicação local em Streamlit que amplia e melhora a qualidade de imagens com IA (Real-ESRGAN, em PyTorch). O usuário escolhe a resolução final (2K a 8K ou personalizada) e ajusta a intensidade da IA para equilibrar nitidez e fidelidade ao original. Tudo roda no computador, sem enviar nenhuma imagem para a internet. Inclui um launcher de um comando e um guia de remoção completa.
 
