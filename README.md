@@ -1,3 +1,5 @@
+<p align="right"><b>🇧🇷 português</b> · <a href="https://github.com/enzoschitini/enzoschitini/blob/main/README.it.md">🇮🇹 italiano</a></p>
+
 <p align="center">
   <img src="assets/banner.svg" width="100%" alt="Enzo Schitini · AI Engineer · Always ready to deploy">
 </p>
